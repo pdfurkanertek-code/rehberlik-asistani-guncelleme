@@ -1,9 +1,9 @@
 {
-  "surum": "2.46.0",
+  "surum": "2.46.1",
   "enAzKabuk": "2.11.0",
   "tarih": "2026-12-02",
-  "not": "Veli raporu yenilendi (2 sayfa, tüm denemeler, ders ders eksikler, toplu çıktı); Maarif denemelerinde konu eşlemesi düzeltildi",
-  "boyut": 1130925,
-  "sha256": "ff7b17b44eca23488cc12ef4a255684aaab94684347c044b7ef3ff347e958442",
-  "imza": "nksG5GcrpV3kDQMSBEzvMyEXKUidllWDBCqaDqK6t+6rMSCxFgnCOrkOmjkFssV/KQWfiqIiNUUagYETLCoeBg=="
+  "not": "Veli raporunda imza satırı kaldırıldı",
+  "boyut": 1130863,
+  "sha256": "9cdaced98e9f0d2ecd90401a0cebb8678c63bf96cd6351d0e209d9f39ed8fd44",
+  "imza": "C/yfMADLE7ib0Qe2SP8G0vUab7k0XQj7cjL4KbtuKEAuq0b9+vMlkAQhzgfrkcCZ9LkEbCtyJ470FzvTiUK/AQ=="
 }
