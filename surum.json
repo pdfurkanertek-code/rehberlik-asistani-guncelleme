@@ -1,9 +1,9 @@
 {
-  "surum": "2.47.1",
+  "surum": "2.48.0",
   "enAzKabuk": "2.11.0",
   "tarih": "2026-12-02",
-  "not": "Zümre raporu: daha ferah düzen, %70 altı kazanımlar tam adla konu konu, çok denemede son 5 deneme, tek şubede şubeye göre analiz",
-  "boyut": 1137450,
-  "sha256": "ae67c2a23f1a0720eb6534ea59e9eee390459dbd9c7a7fef4674a3873db7d82d",
-  "imza": "GCr3auccKky9H7g0dM4JGP4WWAtM0N6Nse4Dq5/7V2aa+jtvHryr0vm8HABwhKes+IKQ6LSeQ2TLcLD2X8DTDw=="
+  "not": "Paylaşım kasasına otomatik yayın (parola bir kez), zümre raporu seçili denemelerle, veli raporunda girmediği denemeler ve daha ölçülü ders yorumları",
+  "boyut": 1138587,
+  "sha256": "6a3f71696b5c9f588cf9954e94482e49c5f0748f9a1d3eedd05da8ee68e7c59e",
+  "imza": "LusGvSKE37VwdBGebZcythATa8t7QjNj2Op8tUllIkHde9Y0mEczN89BVVtrHyMaBd2p+CLUlMdg5udKYaA8Aw=="
 }
