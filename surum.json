@@ -1,9 +1,9 @@
 {
-  "surum": "2.47.0",
+  "surum": "2.47.1",
   "enAzKabuk": "2.11.0",
   "tarih": "2026-12-02",
-  "not": "Zümre raporu yenilendi (tüm deneme türleri, bütün konular şube şube); veli raporunda henüz işlenmemiş konular eksik sayılmaz; veli raporları şube şube; kitapçığı işaretlenmemiş optikte kitapçık otomatik seçilir",
-  "boyut": 1136801,
-  "sha256": "1a2f9f25e50cf51e8f064d2e987d7b81d573a87ca40ac5ee1fdf431bf8baf65a",
-  "imza": "oKTU4Uy0oXuk2UN3GDxe6jrDZJZ6qAeGM0ncQgT0a20kSnuLt1/uu5+j+du8fc72hKCkIlshylMCgMVRm9rADw=="
+  "not": "Zümre raporu: daha ferah düzen, %70 altı kazanımlar tam adla konu konu, çok denemede son 5 deneme, tek şubede şubeye göre analiz",
+  "boyut": 1137450,
+  "sha256": "ae67c2a23f1a0720eb6534ea59e9eee390459dbd9c7a7fef4674a3873db7d82d",
+  "imza": "GCr3auccKky9H7g0dM4JGP4WWAtM0N6Nse4Dq5/7V2aa+jtvHryr0vm8HABwhKes+IKQ6LSeQ2TLcLD2X8DTDw=="
 }
