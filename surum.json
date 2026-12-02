@@ -1,9 +1,9 @@
 {
-  "surum": "2.46.1",
+  "surum": "2.47.0",
   "enAzKabuk": "2.11.0",
   "tarih": "2026-12-02",
-  "not": "Veli raporunda imza satırı kaldırıldı",
-  "boyut": 1130863,
-  "sha256": "9cdaced98e9f0d2ecd90401a0cebb8678c63bf96cd6351d0e209d9f39ed8fd44",
-  "imza": "C/yfMADLE7ib0Qe2SP8G0vUab7k0XQj7cjL4KbtuKEAuq0b9+vMlkAQhzgfrkcCZ9LkEbCtyJ470FzvTiUK/AQ=="
+  "not": "Zümre raporu yenilendi (tüm deneme türleri, bütün konular şube şube); veli raporunda henüz işlenmemiş konular eksik sayılmaz; veli raporları şube şube; kitapçığı işaretlenmemiş optikte kitapçık otomatik seçilir",
+  "boyut": 1136801,
+  "sha256": "1a2f9f25e50cf51e8f064d2e987d7b81d573a87ca40ac5ee1fdf431bf8baf65a",
+  "imza": "oKTU4Uy0oXuk2UN3GDxe6jrDZJZ6qAeGM0ncQgT0a20kSnuLt1/uu5+j+du8fc72hKCkIlshylMCgMVRm9rADw=="
 }
