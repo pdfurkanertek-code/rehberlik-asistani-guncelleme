@@ -1,9 +1,9 @@
 {
-  "surum": "2.45.0",
+  "surum": "2.46.0",
   "enAzKabuk": "2.11.0",
-  "tarih": "2026-11-15",
-  "not": "Çalışma programı: şube görünümünde Şifreli PDF ile kişiye özel programı veliye dağıtma; şifresiz tek tek gönderim seçeneği",
-  "boyut": 1120596,
-  "sha256": "2c25b71b994dc8bae5bb828fbe9ea315a9ba73d4e62cf4168a32068732e98bea",
-  "imza": "G65uCQn03RCMDV+dyZ04nMsvIr/EOqhxqiR5PcBfg4GGMDKTY+3dau+JmLxDzuZDDtc/+1e1goOtqNX0Yg2MCg=="
+  "tarih": "2026-12-02",
+  "not": "Veli raporu yenilendi (2 sayfa, tüm denemeler, ders ders eksikler, toplu çıktı); Maarif denemelerinde konu eşlemesi düzeltildi",
+  "boyut": 1130925,
+  "sha256": "ff7b17b44eca23488cc12ef4a255684aaab94684347c044b7ef3ff347e958442",
+  "imza": "nksG5GcrpV3kDQMSBEzvMyEXKUidllWDBCqaDqK6t+6rMSCxFgnCOrkOmjkFssV/KQWfiqIiNUUagYETLCoeBg=="
 }
